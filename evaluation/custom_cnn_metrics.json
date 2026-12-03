@@ -1,0 +1,10 @@
+{
+    "model": "Custom CNN",
+    "test_images": 380,
+    "accuracy": 0.1868421052631579,
+    "macro_precision": 0.13193759150938209,
+    "macro_recall": 0.21830493966176023,
+    "macro_f1": 0.14125051121647833,
+    "total_inference_time_seconds": 2.9680030000017723,
+    "inference_time_ms_per_image": 7.81053421053098
+}
